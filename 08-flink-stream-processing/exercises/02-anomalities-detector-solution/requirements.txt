@@ -16,7 +16,7 @@ find_libpython==0.4.0
 grpcio==1.69.0
 hdfs==2.7.3
 httplib2==0.22.0
-idna==3.10
+idna==3.15
 numpy==1.24.4
 objsize==0.6.1
 orjson==3.10.15
