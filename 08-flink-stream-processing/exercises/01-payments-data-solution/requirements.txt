@@ -23,7 +23,7 @@ orjson==3.10.15
 pandas==2.2.3
 pemja==0.4.1
 proto-plus==1.25.0
-protobuf==4.23.4
+protobuf==5.29.6
 py4j==0.10.9.7
 pyarrow==11.0.0
 pydot==1.4.2
